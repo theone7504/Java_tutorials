@@ -1,7 +1,7 @@
 import de.ovgu.cs.vc.einfinf.PredefinedColors;
 import de.ovgu.cs.vc.einfinf.graphics.Turtle;
 
-    public class Tutorial1 {
+    public class T01 {
     public static void main(String[] args) {
         Turtle turtle = new Turtle();
         turtle.setStrokeThickness(5);

@@ -1,0 +1,36 @@
+import de.ovgu.cs.vc.einfinf.graphics.Turtle;
+import de.ovgu.cs.vc.einfinf.PredefinedColors;
+
+public class MyTask {
+    public static void main(String[] args) {
+        Turtle t = new Turtle();
+        t.setStrokeThickness(5);
+        t.startAnimation(); // Makes it move visibly
+        // ... your code here
+    }
+}
+
+___________________________________________________
+
+
+import de.ovgu.cs.vc.einfinf.graphics.Draw;
+import de.ovgu.cs.vc.einfinf.PredefinedColors;
+import java.awt.Color; // Sometimes needed for custom colors
+
+// Method 1: Extending Draw (Easiest for access to methods)
+public class MyTask extends Draw {
+    public static void main(String[] args) {
+        MyTask app = new MyTask();
+        // app.drawSomething()...
+    }
+}
+
+// Method 2: Instantiating Draw
+public class MyTask {
+    public static void main(String[] args) {
+        Draw draw = new Draw();
+        // draw.drawSomething()...
+    }
+}
+
+________________________________________________
